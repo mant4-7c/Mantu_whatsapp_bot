@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">RelayBot</string>
+    <string name="listener_service_label">RelayBot WhatsApp Listener</string>
+
+    <!-- Navigation -->
+    <string name="nav_hub">Hub</string>
+    <string name="nav_rules">Rules</string>
+    <string name="nav_console">Console</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Hub / Dashboard -->
+    <string name="hub_title">RelayBot</string>
+    <string name="hub_subtitle">WhatsApp Automation &amp; Remote Control</string>
+    <string name="bot_engine_active">ENGINE ARMED</string>
+    <string name="bot_engine_paused">ENGINE PAUSED</string>
+    <string name="listener_connected">WhatsApp Listener Connected</string>
+    <string name="listener_action_needed">Grant Notification Access</string>
+    <string name="listener_action_desc">Required so RelayBot can detect incoming WhatsApp commands and send automatic quick-replies locally on your device.</string>
+    <string name="btn_enable_access">Open Access Settings</string>
+    <string name="btn_quick_whatsapp">Direct WhatsApp</string>
+    <string name="section_telemetry">Live Device Telemetry</string>
+    <string name="section_quick_commands">Active Command Deck</string>
+    <string name="section_recent_signals">Recent Signal Activity</string>
+    <string name="no_recent_activity">No commands triggered yet. Test a rule in the Console or send a WhatsApp command.</string>
+
+    <!-- Rules -->
+    <string name="rules_title">Automation Rules</string>
+    <string name="rules_subtitle">Control hardware, webhooks, and auto-replies</string>
+    <string name="rules_create">New Rule</string>
+    <string name="rules_empty_title">No matching rules</string>
+    <string name="rules_empty_desc">Create a trigger to control flashlight, audio, telemetry, webhooks, or send dynamic WhatsApp replies.</string>
+    <string name="editor_create_title">Create Bot Rule</string>
+    <string name="editor_edit_title">Edit Bot Rule</string>
+    <string name="btn_save_rule">Save Rule</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- Console -->
+    <string name="console_title">Command Console</string>
+    <string name="console_subtitle">Live bot test sandbox &amp; execution trace</string>
+    <string name="sandbox_title">Bot Sandbox Simulator</string>
+    <string name="sandbox_hint">Runs the real rule engine &amp; device/webhook actions immediately</string>
+    <string name="btn_run_command">Run</string>
+    <string name="btn_clear_logs">Clear</string>
+    <string name="logs_empty_title">Execution log is empty</string>
+    <string name="logs_empty_desc">Incoming WhatsApp triggers and Sandbox runs will appear here with latency and reply trace.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">System &amp; Safeguards</string>
+    <string name="settings_subtitle">Permissions, security PIN &amp; target apps</string>
+    <string name="settings_privacy_note">RelayBot operates 100% locally using Android Notification Listener and quick-reply actions. Not affiliated with WhatsApp LLC.</string>
+    <string name="btn_reset_rules">Restore Starter Rules</string>
+    <string name="btn_dnd_settings">Open DND Settings</string>
+
+    <!-- Direct WhatsApp Dialog -->
+    <string name="direct_wa_title">Send Direct WhatsApp</string>
+    <string name="direct_wa_phone_label">Phone number with country code</string>
+    <string name="direct_wa_message_label">Message text</string>
+    <string name="direct_wa_launch">Open in WhatsApp</string>
+</resources>

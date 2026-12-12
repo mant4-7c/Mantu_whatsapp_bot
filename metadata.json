@@ -1,0 +1,6 @@
+{
+  "name": "RelayBot",
+  "description": "WhatsApp automation bot to trigger device controls, telemetry reports, HTTP webhooks, and smart auto-replies from incoming messages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
